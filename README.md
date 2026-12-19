@@ -3,6 +3,8 @@
 **Track 1 · Build a Subnet · 2026 Bittensor Global Hackathon**
 Testnet: **netuid 742** (Bittensor testnet)
 
+🎬 [Demo video](docs/twapcast_demo.mp4) · 📑 [Pitch deck](docs/TWAPcast_pitch.pdf)
+
 ## The commodity
 Every 5 minutes Polymarket runs a "Bitcoin Up or Down" market that settles on the
 **Chainlink BTC/USD 60-second TWAP** (end vs start), 288 times a day. TWAPcast miners publish a probability `P(Up)` for each round; validators pay them only for
