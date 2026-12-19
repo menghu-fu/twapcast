@@ -1,0 +1,16 @@
+[Unit]
+Description=TWAPcast reference miners (testnet)
+After=network-online.target
+[Service]
+WorkingDirectory=/opt/twapcast
+ExecStart=/opt/twapcast/venv/bin/python -u neurons/miners_multi.py --netuid 742 --wallet-path /opt/twapcast/wallets miner1:model miner2:market miner3:noise
+Restart=always
+RestartSec=30
+Nice=19
+CPUQuota=20%
+MemoryMax=220M
+MemorySwapMax=200M
+StandardOutput=append:/opt/twapcast/logs/miners.log
+StandardError=append:/opt/twapcast/logs/miners.log
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=TWAPcast validator (testnet)
+After=network-online.target
+[Service]
+WorkingDirectory=/opt/twapcast
+ExecStart=/opt/twapcast/venv/bin/python -u neurons/validator.py --netuid 742 --wallet validator --wallet-path /opt/twapcast/wallets --state /opt/twapcast/state/validator_state.pkl --weights-every 4
+Restart=always
+RestartSec=30
+Nice=19
+CPUQuota=20%
+MemoryMax=220M
+MemorySwapMax=200M
+StandardOutput=append:/opt/twapcast/logs/validator.log
+StandardError=append:/opt/twapcast/logs/validator.log
+[Install]
+WantedBy=multi-user.target
