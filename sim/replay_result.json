@@ -1,0 +1,47 @@
+{
+ "informed": {
+  "skill_mnats": 0.268,
+  "t": 1.71,
+  "weight": 0.25
+ },
+ "sybil_1": {
+  "skill_mnats": 0.268,
+  "t": 1.71,
+  "weight": 0.25
+ },
+ "sybil_2": {
+  "skill_mnats": 0.268,
+  "t": 1.71,
+  "weight": 0.25
+ },
+ "sybil_3": {
+  "skill_mnats": 0.268,
+  "t": 1.71,
+  "weight": 0.25
+ },
+ "market_copier": {
+  "skill_mnats": -0.0,
+  "t": -0.92,
+  "weight": 0.0
+ },
+ "noise": {
+  "skill_mnats": -21.865,
+  "t": -3.05,
+  "weight": 0.0
+ },
+ "coinflip_50": {
+  "skill_mnats": -126.588,
+  "t": -9.38,
+  "weight": 0.0
+ },
+ "overconfident": {
+  "skill_mnats": -94.132,
+  "t": -5.42,
+  "weight": 0.0
+ },
+ "lazy_informed": {
+  "skill_mnats": 0.014,
+  "t": 0.19,
+  "weight": 0.0
+ }
+}
