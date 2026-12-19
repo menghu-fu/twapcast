@@ -1,0 +1,33 @@
+[Unit]
+Description=TWAPcast testnet node (1 validator + 2 reference miners, one process)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=twapcast
+Group=twapcast
+WorkingDirectory=/opt/twapcast
+Environment=HOME=/opt/twapcast/state PYTHONUNBUFFERED=1
+ExecStart=/opt/twapcast/venv/bin/python -u /opt/twapcast/twapcast_node.py --wallet-path /opt/twapcast/wallets --state-dir /opt/twapcast/state
+Restart=always
+RestartSec=30
+# --- resource limits: protect the F/M robots ---
+Nice=19
+CPUWeight=10
+CPUQuota=25%
+IOSchedulingClass=idle
+MemoryHigh=180M
+MemoryMax=250M
+MemorySwapMax=0
+TasksMax=64
+# --- sandboxing ---
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/opt/twapcast/state /opt/twapcast/logs
+StandardOutput=append:/opt/twapcast/logs/node.log
+StandardError=append:/opt/twapcast/logs/node.log
+
+[Install]
+WantedBy=multi-user.target
