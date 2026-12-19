@@ -3,7 +3,7 @@
 **Track 1 · Build a Subnet · 2026 Bittensor Global Hackathon**
 Testnet: **netuid 742** (Bittensor testnet)
 
-🎬 [Demo video](docs/twapcast_demo.mp4) · 📑 [Pitch deck](docs/TWAPcast_pitch.pdf)
+🎬 [Demo video](https://youtu.be/H2sB9wdKgQw) · 📑 [Pitch deck](docs/TWAPcast_pitch.pdf)
 
 ## The commodity
 Every 5 minutes Polymarket runs a "Bitcoin Up or Down" market that settles on the
